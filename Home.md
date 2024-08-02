@@ -1,3 +1,6 @@
+# 프로젝트 설명
+- 웹페이지관리시스템 백엔드 프로젝트
+
 # Project Spec
 ## Backend
 - java 17.0.10
@@ -10,4 +13,4 @@
 - IDE: IntelliJ
 - DB Tool: Datagrip
 - VM: Docker
-- API Testing Tool: Postman 
+- API Testing Tool: Postman
