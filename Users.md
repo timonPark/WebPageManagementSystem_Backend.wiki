@@ -30,7 +30,21 @@ socialType
 }
 ```
 - 실패: 계정 삭제
+```
+{
+  "status": "error",
+  "data": null,
+  "message": "해당 계정은 삭제 되었습니다"
+}
+```
 - 실패: 휴면 계정
+```
+{
+  "status": "error",
+  "data": null,
+  "message": "해당 계정은 휴면 계정입니다"
+}
+```
 - 실패: 중복 회원가입
 - 실패: 소셜 인증실패
 
