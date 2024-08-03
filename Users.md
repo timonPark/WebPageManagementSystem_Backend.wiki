@@ -46,7 +46,22 @@ socialType
 }
 ```
 - 실패: 중복 회원가입
+```
+{
+  "status": "error",
+  "data": null,
+  "message": "이미 가입되어 있는 계정입니다. 소셜로그인여부: Y, 소셜타입: naver"
+}
+```
 - 실패: 소셜 인증실패
+```
+{
+  "status": "error",
+  "data": null,
+  "message": ""소셜 kakao 인증에 실패하였습니다. accessToken: {입력한 accessToken}"
+}"
+}
+```
 
 ### 이메일 유효성 검사
 - API Method: GET
