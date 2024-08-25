@@ -2,7 +2,7 @@
 
 ## API 스펙
 ### Menu List
-#### body
+#### Request body
 ```
 query {
   menus {
@@ -28,7 +28,7 @@ query {
 ***
 
 ### Create Menu
-#### body
+#### Request body
 ```
 mutation CreateMenu($input: CreateMenuReqDto) {
   createMenu(input: $input) {
@@ -66,7 +66,7 @@ mutation CreateMenu($input: CreateMenuReqDto) {
 ***
 
 ### Update Menu
-#### body
+#### Request body
 ```
 mutation UpdateMenu($input: UpdateMenuReqDto) {
   updateMenu(input: $input) {
@@ -95,5 +95,34 @@ mutation UpdateMenu($input: UpdateMenuReqDto) {
 ```
 {
   "Authorization" : "Bearer {accessToken}"
+}
+```
+#### Response Body
+##### Success
+```
+{
+  "data": {
+    "updateMenu": {
+      "statusCode": "200",
+      "data": {
+        "result": true
+      },
+      "message": ""
+   }
+}
+
+}
+```
+##### error
+- 존재하지 않는 메뉴
+```
+{
+  "data": {
+    "updateMenu": {
+      "statusCode": "404",
+      "data": null,
+      "message": "No value present"
+    }
+  }
 }
 ```
