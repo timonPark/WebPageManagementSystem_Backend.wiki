@@ -62,3 +62,38 @@ mutation CreateMenu($input: CreateMenuReqDto) {
   "Authorization" : "Bearer {accessToken}"
 }
 ```
+
+***
+
+### Update Menu
+#### body
+```
+mutation UpdateMenu($input: UpdateMenuReqDto) {
+  updateMenu(input: $input) {
+    statusCode
+    data {
+      result
+    }
+    message
+  }
+}
+```
+#### Variables
+```
+{
+  "input": {
+    "menuNo": 77,
+    "name": "메뉴관리",
+    "url": "",
+    "orderNo": 4,
+    "isManager": "Y"
+  }
+}
+```
+
+#### header
+```
+{
+  "Authorization" : "Bearer {accessToken}"
+}
+```
